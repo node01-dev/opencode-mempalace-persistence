@@ -6,6 +6,7 @@ An OpenCode plugin that automatically saves every conversation to MemPalace and 
 
 Follows the official MemPalace automation pattern (same as the Claude Code hooks): the plugin decides **when** to save, the model decides **what** to file via `mp-write.py` one-shots (the bundled MCP server is read-only by design).
 
+[![GitHub](https://img.shields.io/badge/github-node01--dev%2Fopencode--mempalace--persistence-181717?logo=github)](https://github.com/node01-dev/opencode-mempalace-persistence)
 [![npm version](https://img.shields.io/npm/v/opencode-mempalace-persistence.svg)](https://www.npmjs.com/package/opencode-mempalace-persistence)
 [![npm downloads](https://img.shields.io/npm/dm/opencode-mempalace-persistence.svg)](https://www.npmjs.com/package/opencode-mempalace-persistence)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

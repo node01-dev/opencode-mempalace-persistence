@@ -31,12 +31,12 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/geco/opencode-mempalace-persistence.git"
+    "url": "git+https://github.com/node01-dev/opencode-mempalace-persistence.git"
   },
   "bugs": {
-    "url": "https://github.com/geco/opencode-mempalace-persistence/issues"
+    "url": "https://github.com/node01-dev/opencode-mempalace-persistence/issues"
   },
-  "homepage": "https://github.com/geco/opencode-mempalace-persistence#readme",
+  "homepage": "https://github.com/node01-dev/opencode-mempalace-persistence#readme",
   "devDependencies": {
     "@opencode-ai/plugin": "^1.15.0",
     "@types/node": "^26.6.4",
